@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Muhammad Hilal — Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07142e"/>
+      <stop offset="0.55" stop-color="#0b2547"/>
+      <stop offset="1" stop-color="#123a63"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="0.5" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#bae6fd" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#bae6fd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <circle cx="1010" cy="105" r="190" fill="url(#glow)"/>
+
+  <!-- snow / stars -->
+  <g fill="#e0f2fe">
+    <circle cx="70" cy="55" r="3" opacity="0.9"><animate attributeName="cy" values="55;78;55" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="170" cy="120" r="2.2" opacity="0.7"><animate attributeName="cy" values="120;145;120" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="45" r="2.6" opacity="0.8"><animate attributeName="cy" values="45;70;45" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="450" cy="90" r="2" opacity="0.6"><animate attributeName="cy" values="90;112;90" dur="10s" repeatCount="indefinite"/></circle>
+    <circle cx="610" cy="50" r="3" opacity="0.85"><animate attributeName="cy" values="50;76;50" dur="7.5s" repeatCount="indefinite"/></circle>
+    <circle cx="740" cy="130" r="2.2" opacity="0.65"><animate attributeName="cy" values="130;154;130" dur="9.5s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="60" r="2.6" opacity="0.8"><animate attributeName="cy" values="60;84;60" dur="8.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="210" r="2.4" opacity="0.7"><animate attributeName="cy" values="210;234;210" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="120" cy="275" r="2.4" opacity="0.65"><animate attributeName="cy" values="275;298;275" dur="10s" repeatCount="indefinite"/></circle>
+    <circle cx="980" cy="300" r="3" opacity="0.8"><animate attributeName="cy" values="300;322;300" dur="7s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- crescent moon -->
+  <g transform="translate(1005 108)">
+    <path d="M 38 -62 A 72 72 0 1 0 38 62 A 56 56 0 1 1 38 -62 Z" fill="url(#accent)"/>
+    <circle cx="58" cy="-48" r="5" fill="#e0f2fe"/>
+    <path d="M58 -62 L62 -52 L72 -48 L62 -44 L58 -34 L54 -44 L44 -48 L54 -52 Z" fill="#ffffff"/>
+  </g>
+
+  <!-- code brackets -->
+  <text x="82" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" fill="#7dd3fc">&lt;/&gt;</text>
+  <text x="140" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" letter-spacing="4" fill="#bae6fd">HELLO, I AM</text>
+
+  <text x="80" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Muhammad Hilal</text>
+  <rect x="84" y="212" width="210" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <text x="82" y="258" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#e0f2fe">Full-Stack Developer</text>
+  <text x="82" y="298" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#b6d9f2">React · Node.js · Express · MongoDB · MySQL</text>
+  <text x="82" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#8fb8d8">BS Computer Software Engineering · UET Mardan, Pakistan</text>
+</svg>
